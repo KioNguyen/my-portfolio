@@ -2,8 +2,15 @@ import ArrowIcon from "../../../components/Icons/ArrowIcon";
 import Img from "../../../components/smallComp/image/Img";
 export default function AboutMe(props) {
   const technologies = [
-    ["Solidity", "Next.js", "Ether.js", "JavaScript (ES6+)", "Tailwind CSS"],
-    ["Hardhat", "Node.js", "react-moralis", "TypeScript", "Framer Motion"],
+    [
+      "ReactJS",
+      "Next.js",
+      "Angular (8+)",
+      "NestJS",
+      "JavaScript (ES6+)/Typescript",
+      "Tailwind CSS",
+    ],
+    ["Node.JS", "Nest.JS", "MongoDB", "PostgresQL", "AWS"],
   ];
   return (
     <div
@@ -39,12 +46,11 @@ export default function AboutMe(props) {
           <div className="w-full md:w-7/12 space-y-4 sm:text-base text-sm ">
             <div className="font-Header ">
               <span className="text-gray-400  tracking-wide">
-                Hello! My name is Abdellatif and I enjoy solving problems and
-                creating codes that live on the internet. My interest in
-                computer science started back in 2009 when I decided to try
-                learning{" "}
-                <span className="text-AAsecondary">Ethical Hacking</span> using
-                BackTrack OS — it turns out programming skills are essential to
+                Hello! My name is Kio and I enjoy solving problems and creating
+                codes that live on the internet. My interest in computer science
+                started back in 2019 when I decided to try learning{" "}
+                <span className="text-AAsecondary">Javascript</span> using
+                NodeJS — it turns out programming skills are essential to
                 achieve that, my journey with programming started from that
                 time!
               </span>
@@ -61,15 +67,12 @@ export default function AboutMe(props) {
                   export-import companies
                 </span>
                 , also
-                <span className="text-AAsecondary"> freelancing</span> and
-                recently as Lead for the{" "}
-                <span className="text-AAsecondary">
-                  Google Developer Student club
-                </span>
-                . Experienced in Desktop & Web Development, lately with Arduino
-                Development. My main focus these days is creating and testing{" "}
-                <span className="text-AAsecondary">Smart Contracts</span> with
-                Hardhat.
+                <span className="text-AAsecondary"> freelancing</span> .
+                Experienced in Web Development & Saleforce. My main focus these
+                days is creating and testing{" "}
+                <span className="text-AAsecondary">Ocean Logistic</span> and{" "}
+                <span className="text-AAsecondary"> Working Spaces</span> with
+                NodeJS.
               </span>
             </div>
 
@@ -127,7 +130,7 @@ export default function AboutMe(props) {
             <div className="absolute w-5/6 h-5/6  rounded overflow-hidden">
               <div className="absolute w-full h-full group-hover:opacity-0 bg-AAsecondary opacity-10 duration-300 rounded overflow-hidden"></div>
               <Img
-                src={"/img/Puzzle_Neon_Final.jpg"}
+                src={"/img/kio-portfolio.jpg"}
                 className={"object-contain rounded-lg"}
                 alt="My Image Not Found"
               />
