@@ -1,7 +1,6 @@
 import GithubIcon from "../Icons/GithubIcon";
 import InstagramIcon from "../Icons/InstagramIcon";
 import LinkedinIcon from "../Icons/LinkedinIcon";
-import YoutubeIcon from "../Icons/YoutubeIcon";
 const ClickableIcon = (props) => {
   return (
     <a href={props.href} className="" target={"_blank"} rel="noreferrer">
@@ -14,13 +13,12 @@ const ClickableIcon = (props) => {
   );
 };
 const IconsData = [
-  { href: "https://github.com/hktitof", Icon: GithubIcon },
+  { href: "https://github.com/KioNguyen", Icon: GithubIcon },
   {
-    href: "https://www.linkedin.com/in/abdellatif-anaflous/",
+    href: "https://www.linkedin.com/in/hungnv98/",
     Icon: LinkedinIcon,
   },
-  { href: "https://www.instagram.com/titof_abdo/", Icon: InstagramIcon },
-  { href: "https://www.youtube.com/@abdellatif_anaflous", Icon: YoutubeIcon },
+  { href: "https://www.instagram.com/vanhung___/", Icon: InstagramIcon },
 ];
 
 export default function Fotter(props: {
