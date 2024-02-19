@@ -146,7 +146,7 @@ export default function AboutMe(props) {
                 alt="My Image Not Found"
               />
             </div>
-            <div className="absolute w-48 h-full  bg-AAsecondary opacity-60  rounded overflow-hidden"></div>
+            <div className="absolute w-48 h-full  bg-AAsecondary opacity-10  rounded overflow-hidden"></div>
           </div>
         </div>
       </div>

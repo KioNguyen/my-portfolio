@@ -486,7 +486,10 @@ export default function SomethingIveBuilt() {
         <div className="bg-gray-400 h-[0.2px] w-full xl:w-1/3 md:w-1/2"></div>
       </div>
       {/* {RealContent} */}
-      <span className="text-gray-200 text-3xl sm:text-4xl font-bold tracking-wider opacity-85">
+      <span
+        data-aos="fade-up"
+        className="text-gray-200 text-3xl sm:text-4xl font-bold tracking-wider opacity-85"
+      >
         Updating ...
       </span>
     </div>
