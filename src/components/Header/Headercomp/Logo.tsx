@@ -1,0 +1,49 @@
+import { motion } from "motion/react";
+export default function Logo(props: { finishedLoading: boolean }) {
+  return (
+    <>
+      <motion.div
+        initial={{ y: 0, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{
+          type: "spring",
+          y: { delay: props.finishedLoading ? 0 : 8, duration: 0 },
+          opacity: { delay: props.finishedLoading ? 0 : 8, duration: 0 },
+        }}
+        className="relative h-12 w-10"
+      >
+        <motion.span
+          initial={{ x: 1 }}
+          className="font-Header text-AAsecondary absolute flex h-full w-full items-center justify-center text-lg"
+        >
+          K
+        </motion.span>
+
+        <motion.div
+          animate={{ rotate: -30, y: 5 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+        <motion.div
+          animate={{ rotate: 90, x: -10, y: 18 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+        <motion.div
+          animate={{ rotate: 30, y: 31 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+        <motion.div
+          animate={{ rotate: -30, y: 27, x: 19 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+        <motion.div
+          animate={{ rotate: 30, x: 19, y: -10 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+        <motion.div
+          animate={{ rotate: 90, x: 28, y: 2 }}
+          className="bg-AAsecondary h-1 w-6 rounded"
+        ></motion.div>
+      </motion.div>
+    </>
+  );
+}
