@@ -17,7 +17,7 @@ const GetInTouch = () => {
         <div className="flex flex-row items-center space-x-2">
           <span className="text-AAsecondary font-sans text-sm sm:text-base">
             {" "}
-            04.
+            05.
           </span>
           <span className="text-AAsecondary font-sans text-base">
             What&apos;s Next?

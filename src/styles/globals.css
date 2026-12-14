@@ -88,3 +88,23 @@ a {
 * {
   box-sizing: border-box;
 }
+
+/* Animated teal → sky → fuchsia gradient text used for AI highlights. */
+.ai-gradient-text {
+  background: linear-gradient(90deg, #64ffda, #38bdf8, #e879f9, #64ffda);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: ai-gradient-shift 6s linear infinite;
+}
+@keyframes ai-gradient-shift {
+  to {
+    background-position: 300% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-gradient-text {
+    animation: none;
+  }
+}

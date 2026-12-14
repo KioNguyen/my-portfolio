@@ -46,6 +46,35 @@ export default function DesktopMenu(props: { finishedLoading: boolean }) {
         transition={{
           type: "spring",
           duration: props.finishedLoading ? 0 : 1.2,
+          delay: props.finishedLoading ? 0 : 9.55,
+        }}
+        className="text-AAsecondary"
+      >
+        <ReactScrollLink
+          to="AISection"
+          spy={true}
+          smooth={true}
+          offset={-100}
+          duration={200}
+        >
+          &gt; 02.{" "}
+          <span className="ai-gradient-text font-semibold hover:cursor-pointer">
+            AI
+          </span>
+        </ReactScrollLink>
+      </motion.div>
+      <motion.div
+        initial={{
+          y: -40,
+          opacity: 0,
+        }}
+        animate={{
+          y: 0,
+          opacity: 1,
+        }}
+        transition={{
+          type: "spring",
+          duration: props.finishedLoading ? 0 : 1.2,
           delay: props.finishedLoading ? 0 : 9.7,
         }}
         className="text-AAsecondary"
@@ -57,7 +86,7 @@ export default function DesktopMenu(props: { finishedLoading: boolean }) {
           offset={-300}
           duration={200}
         >
-          &gt; 02.{" "}
+          &gt; 03.{" "}
           <span className="hover:text-AAsecondary text-white duration-300 hover:cursor-pointer">
             Experience
           </span>
@@ -86,7 +115,7 @@ export default function DesktopMenu(props: { finishedLoading: boolean }) {
           offset={-100}
           duration={200}
         >
-          &gt; 03.{" "}
+          &gt; 04.{" "}
           <span className="hover:text-AAsecondary text-white duration-300 hover:cursor-pointer">
             Work
           </span>
@@ -115,7 +144,7 @@ export default function DesktopMenu(props: { finishedLoading: boolean }) {
           offset={-100}
           duration={200}
         >
-          &gt; 04.{" "}
+          &gt; 05.{" "}
           <span className="hover:text-AAsecondary text-white duration-300 hover:cursor-pointer">
             Contact
           </span>
