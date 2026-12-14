@@ -1,6 +1,6 @@
 import type { ComponentType, SVGProps } from "react";
 import GithubIcon from "../Icons/GithubIcon";
-import InstagramIcon from "../Icons/InstagramIcon";
+import FacebookIcon from "../Icons/FacebookIcon";
 import LinkedinIcon from "../Icons/LinkedinIcon";
 
 type IconComponent = ComponentType<
@@ -27,10 +27,10 @@ const ClickableIcon = (props: ClickableIconProps) => {
 const IconsData: ClickableIconProps[] = [
   { href: "https://github.com/KioNguyen", Icon: GithubIcon },
   {
-    href: "https://www.linkedin.com/in/hungnv98/",
+    href: "https://www.linkedin.com/in/kionguyen98/",
     Icon: LinkedinIcon,
   },
-  { href: "https://www.instagram.com/vanhung___/", Icon: InstagramIcon },
+  { href: "https://www.facebook.com/kionguyen98/", Icon: FacebookIcon },
 ];
 
 const Footer = (props: {

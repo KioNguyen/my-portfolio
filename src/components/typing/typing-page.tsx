@@ -331,7 +331,7 @@ const TypingPage = () => {
           </main>
           <Footer
             className="absolute bottom-0"
-            link="https://github.com/hktitof/Typing"
+            link="https://github.com/KioNguyen/my-portfolio"
           />
         </>
       )}
@@ -345,7 +345,7 @@ const TypingPage = () => {
             statistics={statistics}
             timeToType={timeToType}
           />
-          <Footer className="pt-16" link="https://github.com/hktitof/Typing" />
+          <Footer className="pt-16" link="https://github.com/KioNguyen/my-portfolio" />
         </>
       )}
     </div>

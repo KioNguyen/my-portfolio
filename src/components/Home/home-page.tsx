@@ -5,6 +5,7 @@ import Footer from "@/components/Footer/Footer";
 import Header from "@/components/Header/Header";
 import Startup from "@/components/Header/StartupLogo/Startup";
 import AboutMe from "@/components/Home/AboutMe/AboutMe";
+import AIExperience from "@/components/Home/AIExperience/AIExperience";
 import GetInTouch from "@/components/Home/GetInTouch/GetInTouch";
 import MyName from "@/components/Home/MyName/MyName";
 import SocialMediaArround from "@/components/Home/SocialMediaArround/SocialMediaArround";
@@ -72,12 +73,13 @@ const HomePage = () => {
       <MyName finishedLoading={finishedLoading} />
       <SocialMediaArround finishedLoading={finishedLoading} />
       {finishedLoading ? <AboutMe /> : null}
+      {finishedLoading ? <AIExperience /> : null}
       {finishedLoading ? <WhereIHaveWorked /> : null}
       {finishedLoading ? <SomethingIveBuilt /> : null}
       {finishedLoading ? <GetInTouch /> : null}
       {finishedLoading ? (
         <Footer
-          githubUrl={"https://github.com/hktitof/my-website"}
+          githubUrl={"https://github.com/KioNguyen/my-portfolio"}
           hideSocialsInDesktop={true}
         />
       ) : null}

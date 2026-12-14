@@ -5,14 +5,23 @@ import Img from "@/components/smallComp/image/Img";
 const AboutMe = () => {
   const technologies = [
     [
-      "ReactJS",
-      "Next.js",
-      "Angular (8+)",
-      "NestJS",
-      "JavaScript (ES6+)/Typescript",
-      "Tailwind CSS",
+      "TypeScript / JavaScript",
+      "React / Next.js",
+      "Angular",
+      "React Native",
+      "Tailwind CSS / MUI",
+      "GraphQL / gRPC",
+      "LLMs: OpenAI / Claude",
+      "AI agents / MCP",
     ],
-    ["Node.JS", "Nest.JS", "MongoDB", "PostgresQL", "AWS"],
+    [
+      "Node.js / NestJS",
+      "PostgreSQL / MongoDB / Prisma",
+      "Kafka / Redis / BullMQ",
+      "AWS / Terraform",
+      "Kubernetes / GitOps",
+      "Keycloak / SSO",
+    ],
   ];
   return (
     <motion.div
@@ -48,33 +57,29 @@ const AboutMe = () => {
           <div className="w-full space-y-4 text-sm sm:text-base md:w-7/12">
             <div className="font-Header">
               <span className="tracking-wide text-gray-400">
-                Hello! My name is Kio and I enjoy solving problems and creating
-                codes that live on the internet. My interest in computer science
-                started back in 2019 when I decided to try learning{" "}
-                <span className="text-AAsecondary">Javascript</span> using
-                NodeJS — it turns out programming skills are essential to
-                achieve that, my journey with programming started from that
-                time!
+                Hello! My name is Kio and I enjoy building software that
+                real businesses run on. My journey started back in 2018 when I
+                picked up <span className="text-AAsecondary">JavaScript</span>{" "}
+                with NodeJS, and I graduated in Software Engineering from{" "}
+                <span className="text-AAsecondary">HCMUTE</span> in 2020.
               </span>
             </div>
             <div className="font-Header tracking-wide">
               <span className="text-gray-400">
-                Fast-forward to today, I&apos;ve had the privilege of working at
-                <span className="text-AAsecondary">
-                  {" "}
-                  a huge manufacturing company
-                </span>
-                ,<span className="text-AAsecondary"> a start-up</span>,{" "}
-                <span className="text-AAsecondary">
-                  export-import companies
-                </span>
-                , also
-                <span className="text-AAsecondary"> freelancing</span> .
-                Experienced in Web Development & Saleforce. My main focus these
-                days is creating and testing{" "}
-                <span className="text-AAsecondary">Ocean Logistic</span> and{" "}
-                <span className="text-AAsecondary"> Working Spaces</span> with
-                NodeJS.
+                Fast-forward to today, I&apos;ve shipped products for{" "}
+                <span className="text-AAsecondary">Samsung</span>,{" "}
+                <span className="text-AAsecondary">Ocean Network Express</span>,{" "}
+                <span className="text-AAsecondary">ADB SAFEGATE</span>,{" "}
+                <span className="text-AAsecondary">Yara</span> and{" "}
+                <span className="text-AAsecondary">Setel</span>, across
+                logistics, fintech, healthcare, aviation and
+                EV charging. These days my focus is{" "}
+                <span className="text-AAsecondary">AI engineering</span>:
+                vision-LLM document extraction, tool-using{" "}
+                <span className="text-AAsecondary">agents</span> with OpenAI and
+                Claude, and{" "}
+                <span className="text-AAsecondary">AI-native workflows</span>{" "}
+                with Claude Code and MCP.
               </span>
             </div>
 

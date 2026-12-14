@@ -1,9 +1,8 @@
 import type { ComponentType, SVGProps } from "react";
 import { motion } from "motion/react";
 import GithubIcon from "../../Icons/GithubIcon";
-import InstagramIcon from "../../Icons/InstagramIcon";
+import FacebookIcon from "../../Icons/FacebookIcon";
 import LinkedinIcon from "../../Icons/LinkedinIcon";
-import YoutubeIcon from "../../Icons/YoutubeIcon";
 
 type IconAnimProps = {
   href: string;
@@ -47,23 +46,15 @@ const SocialMediaArround = (props: { finishedLoading: boolean }) => {
             {/* Github Icon */}
             <IconClickableWithAnimation
               Icon={GithubIcon}
-              href={"https://github.com/hktitof"}
+              href={"https://github.com/KioNguyen"}
             />
             {/* Linkedin icon */}
             <IconClickableWithAnimation
               Icon={LinkedinIcon}
-              href={"https://www.linkedin.com/in/abdellatif-anaflous/"}
+              href={"https://www.linkedin.com/in/kionguyen98/"}
             />
-            {/* Instagram Icon */}
-            <IconClickableWithAnimation
-              Icon={InstagramIcon}
-              href={"https://www.instagram.com/titof_abdo/"}
-            />
-            {/* Youtube Icon */}
-            <IconClickableWithAnimation
-              Icon={YoutubeIcon}
-              href={"https://www.youtube.com/@abdellatif_anaflous"}
-            />
+            {/* Facebook Icon */}
+            <IconClickableWithAnimation Icon={FacebookIcon} href={"https://www.facebook.com/kionguyen98/"} />
           </div>
           <div className="h-28 w-0.5 bg-gray-400"></div>
         </div>

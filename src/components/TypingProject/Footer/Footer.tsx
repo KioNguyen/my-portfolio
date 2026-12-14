@@ -1,8 +1,7 @@
 import React from "react";
 import GithubIcon from "../../Icons/GithubIcon";
-import InstagramIcon from "../../Icons/InstagramIcon";
+import FacebookIcon from "../../Icons/FacebookIcon";
 import LinkedinIcon from "../../Icons/LinkedinIcon";
-import YoutubeIcon from "../../Icons/YoutubeIcon";
 type Props = { href: string; Icon: React.FC<{ className: string }> };
 const ClickableIcon = (props: Props) => {
   return (
@@ -23,19 +22,12 @@ export default function Fotter(props: { link: string; className: string }) {
     >
       {/* // ? Reach me at */}
       <div className="flex flex-row space-x-8">
-        <ClickableIcon href={"https://github.com/hktitof"} Icon={GithubIcon} />
+        <ClickableIcon href={"https://github.com/KioNguyen"} Icon={GithubIcon} />
         <ClickableIcon
-          href={"https://www.linkedin.com/in/abdellatif-anaflous/"}
+          href={"https://www.linkedin.com/in/kionguyen98/"}
           Icon={LinkedinIcon}
         />
-        <ClickableIcon
-          href={"https://www.instagram.com/titof_abdo/"}
-          Icon={InstagramIcon}
-        />
-        <ClickableIcon
-          href={"https://www.youtube.com/c/NTTFT"}
-          Icon={YoutubeIcon}
-        />
+        <ClickableIcon href={"https://www.facebook.com/kionguyen98/"} Icon={FacebookIcon} />
       </div>
       <a href={props.link} className="" target={"_blank"} rel="noreferrer">
         <div className="group flex flex-col items-center justify-center space-y-2 font-mono text-sm text-gray-400">

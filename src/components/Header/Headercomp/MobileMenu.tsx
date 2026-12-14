@@ -41,6 +41,20 @@ const MobileMenu = (props: MobileMenuProps) => {
             </span>
           </Link>
           <Link
+            to="AISection"
+            spy={true}
+            smooth={true}
+            offset={-50}
+            duration={200}
+            onClick={() => closeMenu()}
+            className="flex flex-col space-y-2 text-center"
+          >
+            <span className="text-AAsecondary font-mono text-xs">02.</span>
+            <span className="font-Text2 ai-gradient-text text-sm font-semibold hover:cursor-pointer sm:text-base">
+              AI Engineering
+            </span>
+          </Link>
+          <Link
             to="WhereIhaveWorkedSection"
             spy={true}
             smooth={true}
@@ -50,7 +64,7 @@ const MobileMenu = (props: MobileMenuProps) => {
             className="flex flex-col space-y-2 text-center"
           >
             <span className="text-AAsecondary font-mono text-xs hover:cursor-pointer">
-              02.
+              03.
             </span>
             <span className="font-Text2 hover:text-AAsecondary text-sm text-white duration-300 hover:cursor-pointer sm:text-base">
               Experience
@@ -65,7 +79,7 @@ const MobileMenu = (props: MobileMenuProps) => {
             onClick={() => closeMenu()}
             className="flex flex-col space-y-2 text-center"
           >
-            <span className="text-AAsecondary font-mono text-xs">03.</span>
+            <span className="text-AAsecondary font-mono text-xs">04.</span>
             <span className="font-Text2 hover:text-AAsecondary text-sm text-white duration-300 hover:cursor-pointer sm:text-base">
               Work
             </span>
@@ -79,7 +93,7 @@ const MobileMenu = (props: MobileMenuProps) => {
             onClick={() => closeMenu()}
             className="flex flex-col space-y-2 text-center"
           >
-            <span className="text-AAsecondary font-mono text-xs">04.</span>
+            <span className="text-AAsecondary font-mono text-xs">05.</span>
             <span className="font-Text2 hover:text-AAsecondary text-sm text-white duration-300 hover:cursor-pointer sm:text-base">
               Contact
             </span>
